@@ -1,0 +1,101 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="USERS" directorySegmentName="seg_0" id="2541A286-DADF-9096-B6CB-803520B428A4">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>FCCA7F1D-07E0-7A0D-FCA0-6D2D62741DD8</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="PASSWORD" id="06D6D97A-6F44-FD66-7FFE-2D3FC83086A8">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SECURITY_ANSWER" id="217F82D0-7194-42DE-77F7-2B637FE6BBF7">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SECURITY_QUESTION" id="5FAE9034-E7A9-B759-7768-CCE353279DDC">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CREATED_AT" id="740F2930-7577-C6EC-C92F-15D61E439296">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="EMAIL" id="7AEE96F1-7A72-C364-A7EA-9600C1543D1A">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USERNAME" id="F74F70DD-BE36-A151-A1A2-0531D1B83AB6">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_TYPE" id="FCEA0482-01CF-DD02-B46D-F6FA29FA9E92">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_ID" id="FDF65507-A32D-CCC6-210E-C8497561F2C3">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="IS_PRIVATE" id="FED58B83-1DC5-18F7-40A3-5565331FD75B">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<defaultValue>0</defaultValue>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="USERS_PK" id="BEB7EAAB-E2D7-01E7-C77B-512582310AF9">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="USERS_USERNAME_UN" id="04FABD46-9249-0CFF-FB18-908569F581E1">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="USERS_EMAIL_UN" id="2C1E1512-7278-FF1C-5122-6F3C24C27F36">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

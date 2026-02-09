@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="BUSINESS_LINKS" directorySegmentName="seg_0" id="53DE99EB-315E-2BCE-39FF-0674BDBA315C">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>FCCA7F1D-07E0-7A0D-FCA0-6D2D62741DD8</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="LINK_TITLE" id="003A7480-F2E8-1AAD-52AE-D03DFD578924">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BUSINESS_ID" id="4BF56A2F-5A91-3211-98C5-2B42CB2F23C8">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LINK_URL" id="62DA7F07-6F3C-FED7-C013-F0BFA122FAB5">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LINK_ID" id="A8297AD4-142D-8D6C-6A3A-8C4A42109201">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CREATED_AT" id="D1042F54-0461-6CB6-F7D8-36B9D2C91AAB">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_BUSINESS_LINKS_USER" id="9CAC9F61-7081-832C-73A4-E18ACFCF0EE7">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="BUSINESS_LINKS_PK" id="E4DCFF71-E974-2402-F541-1D776572E9C0">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

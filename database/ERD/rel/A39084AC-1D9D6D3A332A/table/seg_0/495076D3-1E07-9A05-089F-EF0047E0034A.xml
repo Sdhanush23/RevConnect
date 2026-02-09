@@ -1,0 +1,144 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="495076D3-1E07-9A05-089F-EF0047E0034A" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PRODUCTS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PRODUCTS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PRODUCT_ID" id="6B3F4B09-B680-F539-5BAD-4AEC9E7E5C93">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>PRODUCT_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BUSINESS_ID" id="F188404A-0076-0ADC-E50E-55A522EF451B">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>BUSINESS_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="23D177BA-A387-6861-2DD4-1085E87DCB59" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="NAME" id="FA60CEAA-7F6D-361B-11F8-DBD1CEFA7E24">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>NAME</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCRIPTION" id="00615EA7-BCC6-8418-F48D-DE8580524ACA">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>DESCRIPTION</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 BYTE</dataTypeSize>
+<ownDataTypeParameters>500 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PRICE" id="A5CA8C83-92AE-9944-781F-DEF1201A0EC1">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>PRICE</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="STOCK" id="B0B3029D-367A-AF03-5307-A4A8C5697ADC">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>STOCK</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CREATED_AT" id="5C63A870-A6FF-1DAD-9945-20015EEDF23E">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PRODUCTS</sourceObjSchema>
+<sourceObjName>CREATED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>SYSTIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F4460650-B1E9-30CF-6701-A23792C18863" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PRODUCTS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008308</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6B3F4B09-B680-F539-5BAD-4AEC9E7E5C93"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9F114705-B6C8-C22F-D40D-494718BBE7E4" name="SYS_C008309">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F188404A-0076-0ADC-E50E-55A522EF451B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

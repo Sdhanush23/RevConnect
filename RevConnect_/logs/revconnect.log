@@ -1,0 +1,385 @@
+2026-02-09 19:15:53 INFO  UserService - Attempting to register user with email: checkgmail.com
+2026-02-09 19:15:53 WARN  UserService - Registration failed: Invalid email format checkgmail.com
+2026-02-09 19:16:22 INFO  UserService - Attempting to register user with email: check@gmail.com
+2026-02-09 19:16:22 WARN  UserService - Registration failed: Weak password for email check@gmail.com
+2026-02-09 19:16:47 INFO  UserService - Attempting to register user with email: check@gmail.com
+2026-02-09 19:16:47 WARN  UserService - Registration failed: Security question empty for email check@gmail.com
+2026-02-09 19:23:10 INFO  UserService - Attempting to register user with email: check@gmail.com
+2026-02-09 19:23:10 WARN  UserService - Registration failed: Security answer empty for email check@gmail.com
+2026-02-09 19:24:27 INFO  UserService - Login attempt for email: b@gmail.com
+2026-02-09 19:24:28 INFO  UserDAO - User login successful for email: b@gmail.com
+2026-02-09 19:24:28 INFO  UserService - Login successful for email: b@gmail.com
+2026-02-09 19:44:25 INFO  UserService - Password reset attempt for email: test2@gmail.com
+2026-02-09 19:44:25 INFO  UserDAO - Password updated successfully for email: test2@gmail.com
+2026-02-09 19:44:25 INFO  UserService - Password reset successful for email: test2@gmail.com
+2026-02-09 19:45:37 INFO  UserService - Login attempt for email: test2@gmail.com
+2026-02-09 19:45:38 INFO  UserDAO - User login successful for email: test2@gmail.com
+2026-02-09 19:45:38 INFO  UserService - Login successful for email: test2@gmail.com
+2026-02-09 19:46:04 INFO  PostService - User 126 attempting to create post
+2026-02-09 19:46:04 INFO  PostDAO - Post created successfully. postId: 243 for userId: 126
+2026-02-09 19:46:04 INFO  PostService - Post creation completed for userId: 126 postId: 243
+2026-02-09 19:47:15 INFO  LikeService - User 126 attempting to like post 23
+2026-02-09 19:47:15 WARN  LikeService - Like failed: Post 23 does not exist (User 126)
+2026-02-09 19:55:49 INFO  UserService - Login attempt for email: test2@gmail.com
+2026-02-09 19:55:50 INFO  UserDAO - User login successful for email: test2@gmail.com
+2026-02-09 19:55:50 INFO  UserService - Login successful for email: test2@gmail.com
+2026-02-09 19:55:57 INFO  LikeService - User 126 attempting to like post 22
+2026-02-09 19:55:57 WARN  LikeService - Like blocked: User 126 tried liking private account 21 post 22
+2026-02-09 19:57:28 INFO  PostService - User 126 attempting to update post 243
+2026-02-09 19:57:28 INFO  PostDAO - Post updated successfully. postId: 243 userId: 126
+2026-02-09 19:57:43 INFO  PostService - User 126 attempting to delete post 243
+2026-02-09 19:57:43 INFO  PostDAO - Post deleted successfully. postId: 243 userId: 126
+2026-02-09 19:58:02 INFO  FollowService - User 126 attempting to follow user 22
+2026-02-09 19:58:02 INFO  FollowDAO - Attempting to insert follow: 126 -> 22
+2026-02-09 19:58:02 INFO  FollowDAO - Follow inserted successfully: 126 -> 22
+2026-02-09 19:58:02 INFO  FollowService - User 126 successfully followed user 22
+2026-02-09 19:58:02 INFO  FollowService - Follow notification created for user 22
+2026-02-09 19:58:22 INFO  FollowService - User 126 attempting to unfollow user 22
+2026-02-09 19:58:22 INFO  FollowDAO - Attempting to delete follow: 126 -> 22
+2026-02-09 19:58:22 INFO  FollowDAO - Unfollow successful: 126 -> 22
+2026-02-09 19:58:22 INFO  FollowService - User 126 successfully unfollowed user 22
+2026-02-09 19:59:31 INFO  FollowService - Fetching following list for user 126
+2026-02-09 19:59:31 INFO  FollowDAO - Fetching following list for user 126
+2026-02-09 19:59:41 INFO  FollowService - Fetching followers list for user 126
+2026-02-09 19:59:41 INFO  FollowDAO - Fetching followers list for user 126
+2026-02-09 19:59:48 INFO  FollowService - User 126 attempting to follow user 22
+2026-02-09 19:59:48 INFO  FollowDAO - Attempting to insert follow: 126 -> 22
+2026-02-09 19:59:49 INFO  FollowDAO - Follow inserted successfully: 126 -> 22
+2026-02-09 19:59:49 INFO  FollowService - User 126 successfully followed user 22
+2026-02-09 20:00:10 INFO  FollowService - User 126 attempting to follow user 63
+2026-02-09 20:00:10 INFO  FollowDAO - Attempting to insert follow: 126 -> 63
+2026-02-09 20:00:10 INFO  FollowDAO - Follow inserted successfully: 126 -> 63
+2026-02-09 20:00:10 INFO  FollowService - User 126 successfully followed user 63
+2026-02-09 20:00:10 INFO  FollowService - Follow notification created for user 63
+2026-02-09 20:00:18 INFO  FollowService - Fetching following list for user 126
+2026-02-09 20:00:18 INFO  FollowDAO - Fetching following list for user 126
+2026-02-09 20:00:29 INFO  FollowService - Fetching followers list for user 126
+2026-02-09 20:00:29 INFO  FollowDAO - Fetching followers list for user 126
+2026-02-09 20:00:39 INFO  FollowService - Fetching follower count for user 126
+2026-02-09 20:00:39 INFO  FollowService - Fetching following count for user 126
+2026-02-09 20:00:39 INFO  LikeService - Fetching total likes received for user 126
+2026-02-09 20:00:39 INFO  LikeDAO - Fetching total likes received for userId 126
+2026-02-09 20:00:39 INFO  LikeDAO - Total likes received by userId 126 is 0
+2026-02-09 20:01:54 INFO  FollowService - Fetching follower count for user 126
+2026-02-09 20:01:54 INFO  FollowService - Fetching following count for user 126
+2026-02-09 20:01:54 INFO  LikeService - Fetching total likes received for user 126
+2026-02-09 20:01:54 INFO  LikeDAO - Fetching total likes received for userId 126
+2026-02-09 20:01:54 INFO  LikeDAO - Total likes received by userId 126 is 0
+2026-02-09 20:02:33 INFO  PostService - User 126 attempting to create post
+2026-02-09 20:02:34 INFO  PostDAO - Post created successfully. postId: 244 for userId: 126
+2026-02-09 20:02:34 INFO  PostService - Post creation completed for userId: 126 postId: 244
+2026-02-09 20:02:45 INFO  PostService - User 126 attempting to create post
+2026-02-09 20:02:45 INFO  PostDAO - Post created successfully. postId: 245 for userId: 126
+2026-02-09 20:02:45 INFO  PostService - Post creation completed for userId: 126 postId: 245
+2026-02-09 20:04:18 INFO  FollowService - Fetching follower count for user 63
+2026-02-09 20:04:18 INFO  FollowService - Fetching following count for user 63
+2026-02-09 20:04:45 INFO  FollowService - Fetching follower count for user 22
+2026-02-09 20:04:45 INFO  FollowService - Fetching following count for user 22
+2026-02-09 20:06:12 INFO  PostService - User 126 attempting to repost post 82
+2026-02-09 20:06:13 INFO  PostDAO - Repost created successfully. originalPostId: 82 by userId: 126
+2026-02-09 20:07:06 INFO  ConnectionService - User 126 attempting to send connection request to user 63
+2026-02-09 20:07:06 WARN  ConnectionService - Connection blocked: 126 (PERSONAL) -> 63 (BUSINESS)
+2026-02-09 20:07:24 INFO  ConnectionService - User 126 attempting to send connection request to user 21
+2026-02-09 20:07:24 INFO  ConnectionDAO - Attempting to insert connection request: 126 -> 21
+2026-02-09 20:07:24 INFO  ConnectionDAO - Connection request inserted successfully: 126 -> 21
+2026-02-09 20:07:24 INFO  ConnectionService - Connection request sent successfully: 126 -> 21
+2026-02-09 20:07:24 INFO  ConnectionService - Connection request notification created for user 21
+2026-02-09 20:07:52 INFO  ConnectionDAO - Fetching pending requests for user 126
+2026-02-09 20:07:52 INFO  ConnectionDAO - Fetched 0 pending requests for user 126
+2026-02-09 20:08:11 INFO  ConnectionService - User 126 attempting to accept connection request from ds
+2026-02-09 20:08:11 WARN  ConnectionService - Accept failed: username ds does not exist
+2026-02-09 20:08:28 INFO  ConnectionService - User 126 attempting to reject connection request from fef
+2026-02-09 20:08:28 WARN  ConnectionService - Reject failed: username fef does not exist
+2026-02-09 20:09:01 INFO  ConnectionService - User 126 attempting to remove connection with 22
+2026-02-09 20:09:01 WARN  ConnectionService - Remove failed: 126 and 22 are not connected
+2026-02-09 20:09:11 INFO  ConnectionService - User 126 attempting to remove connection with 63
+2026-02-09 20:09:11 WARN  ConnectionService - Remove failed: 126 and 63 are not connected
+2026-02-09 20:09:56 INFO  UserService - Password change attempt for userId: 126
+2026-02-09 20:09:56 INFO  UserDAO - Password updated successfully for userId: 126
+2026-02-09 20:09:56 INFO  UserService - Password changed successfully for userId: 126
+2026-02-09 20:10:04 INFO  UserService - Toggling privacy for userId: 126
+2026-02-09 20:10:04 INFO  UserDAO - Privacy toggled successfully for userId: 126
+2026-02-09 20:10:04 INFO  UserService - Privacy toggled successfully for userId: 126
+2026-02-09 20:11:10 INFO  PostService - User 126 attempting to pin post 102
+2026-02-09 20:11:53 INFO  PostService - User 126 attempting to pin post 245
+2026-02-09 20:11:53 INFO  PostDAO - Post pinned successfully. postId: 245 userId: 126
+2026-02-09 20:12:12 INFO  PostService - User 126 attempting to pin post 246
+2026-02-09 20:12:12 INFO  PostDAO - Post pinned successfully. postId: 246 userId: 126
+2026-02-09 20:12:28 INFO  PostService - User 126 attempting to unpin post 246
+2026-02-09 20:12:28 INFO  PostDAO - Post unpinned successfully. postId: 246 userId: 126
+2026-02-09 20:12:41 INFO  ConnectionService - User 126 attempting to send connection request to user 63
+2026-02-09 20:12:41 WARN  ConnectionService - Connection blocked: 126 (PERSONAL) -> 63 (BUSINESS)
+2026-02-09 20:12:47 INFO  ConnectionService - User 126 attempting to send connection request to user 21
+2026-02-09 20:12:47 INFO  ConnectionDAO - Connection status between 126 and 21 is PENDING
+2026-02-09 20:12:47 WARN  ConnectionService - Duplicate connection request: 126 -> 21
+2026-02-09 20:13:10 INFO  ConnectionDAO - Connection status between 126 and 21 is PENDING
+2026-02-09 20:13:25 INFO  FollowService - Fetching follower count for user 62
+2026-02-09 20:13:25 INFO  FollowService - Fetching following count for user 62
+2026-02-09 20:13:43 INFO  FollowService - Fetching follower count for user 5
+2026-02-09 20:13:43 INFO  FollowService - Fetching following count for user 5
+2026-02-09 20:15:04 INFO  LikeService - User 126 attempting to like post 86
+2026-02-09 20:15:04 INFO  LikeDAO - Attempting to insert like for postId 86 by userId 126
+2026-02-09 20:15:04 INFO  LikeDAO - Like inserted successfully for postId 86 by userId 126
+2026-02-09 20:15:04 INFO  LikeService - User 126 liked post 86
+2026-02-09 20:15:04 INFO  LikeService - Notification created for user 22 about like on post 86
+2026-02-09 20:15:17 INFO  LikeService - User 126 attempting to like post 56767
+2026-02-09 20:15:17 WARN  LikeService - Like failed: Post 56767 does not exist (User 126)
+2026-02-09 20:15:26 INFO  LikeService - User 126 attempting to unlike post 232
+2026-02-09 20:15:26 INFO  LikeDAO - Attempting to unlike postId 232 by userId 126
+2026-02-09 20:15:26 WARN  LikeDAO - Unlike failed: No like found for postId 232 by userId 126
+2026-02-09 20:15:26 WARN  LikeService - Unlike failed: User 126 post 232
+2026-02-09 20:15:37 INFO  LikeService - User 126 attempting to unlike post 86
+2026-02-09 20:15:37 INFO  LikeDAO - Attempting to unlike postId 86 by userId 126
+2026-02-09 20:15:37 INFO  LikeDAO - Unlike successful for postId 86 by userId 126
+2026-02-09 20:15:37 INFO  LikeService - User 126 unliked post 86
+2026-02-09 20:15:50 INFO  LikeService - User 126 attempting to like post 86
+2026-02-09 20:15:50 INFO  LikeDAO - Attempting to insert like for postId 86 by userId 126
+2026-02-09 20:15:50 INFO  LikeDAO - Like inserted successfully for postId 86 by userId 126
+2026-02-09 20:15:50 INFO  LikeService - User 126 liked post 86
+2026-02-09 20:15:50 INFO  LikeService - Notification created for user 22 about like on post 86
+2026-02-09 20:16:21 INFO  CommentService - User 126 attempting to comment on post 86
+2026-02-09 20:16:22 INFO  CommentDAO - Attempting to add comment for postId: 86 by userId: 126
+2026-02-09 20:16:22 INFO  CommentDAO - Comment added successfully for postId: 86 by userId: 126
+2026-02-09 20:16:22 INFO  CommentService - Comment added successfully by user 126 on post 86
+2026-02-09 20:16:22 INFO  CommentService - Notification created for user 22 about comment on post 86
+2026-02-09 20:16:33 INFO  CommentService - Fetching comments for post 86
+2026-02-09 20:16:33 INFO  CommentDAO - Fetching comments for postId: 86
+2026-02-09 20:16:33 INFO  CommentDAO - Fetched 1 comments for postId: 86
+2026-02-09 20:17:17 INFO  CommentService - User 126 attempting to delete comment 86
+2026-02-09 20:17:17 INFO  CommentDAO - User 126 attempting to delete comment 86
+2026-02-09 20:17:17 WARN  CommentDAO - Delete attempt failed for commentId 86 by user 126
+2026-02-09 20:17:17 WARN  CommentService - Failed deletion attempt for comment 86 by user 126
+2026-02-09 20:17:32 INFO  CommentService - Fetching comments for post 86
+2026-02-09 20:17:32 INFO  CommentDAO - Fetching comments for postId: 86
+2026-02-09 20:17:32 INFO  CommentDAO - Fetched 1 comments for postId: 86
+2026-02-09 20:17:44 INFO  CommentService - User 126 attempting to delete comment 142
+2026-02-09 20:17:44 INFO  CommentDAO - User 126 attempting to delete comment 142
+2026-02-09 20:17:44 INFO  CommentDAO - Comment 142 deleted successfully by user 126
+2026-02-09 20:17:44 INFO  CommentService - Comment 142 deleted successfully by user 126
+2026-02-09 20:18:06 INFO  CommentService - User 126 attempting to comment on post 86
+2026-02-09 20:18:06 INFO  CommentDAO - Attempting to add comment for postId: 86 by userId: 126
+2026-02-09 20:18:06 INFO  CommentDAO - Comment added successfully for postId: 86 by userId: 126
+2026-02-09 20:18:06 INFO  CommentService - Comment added successfully by user 126 on post 86
+2026-02-09 20:18:06 INFO  CommentService - Notification created for user 22 about comment on post 86
+2026-02-09 20:19:05 INFO  UserService - Login attempt for email: a@gmail.com
+2026-02-09 20:19:05 WARN  UserDAO - Failed login attempt for email: a@gmail.com
+2026-02-09 20:19:05 WARN  UserService - Login failed for email: a@gmail.com
+2026-02-09 20:19:15 INFO  UserService - Login attempt for email: a@gmail.com
+2026-02-09 20:19:15 INFO  UserDAO - User login successful for email: a@gmail.com
+2026-02-09 20:19:15 INFO  UserService - Login successful for email: a@gmail.com
+2026-02-09 20:19:35 INFO  ConnectionDAO - Fetching pending requests for user 21
+2026-02-09 20:19:35 INFO  ConnectionDAO - Fetched 1 pending requests for user 21
+2026-02-09 20:19:48 INFO  ConnectionService - User 21 attempting to accept connection request from test2
+2026-02-09 20:19:48 INFO  ConnectionDAO - Attempting to accept connectionId 141
+2026-02-09 20:19:49 INFO  ConnectionDAO - Connection 141 accepted successfully
+2026-02-09 20:19:49 INFO  ConnectionService - Connection accepted between 21 and 126
+2026-02-09 20:19:49 INFO  ConnectionService - Connection accepted notification created for user 126
+2026-02-09 20:20:05 INFO  ConnectionDAO - Connection status between 21 and 126 is ACCEPTED
+2026-02-09 20:20:05 INFO  FollowService - Fetching follower count for user 126
+2026-02-09 20:20:05 INFO  FollowService - Fetching following count for user 126
+2026-02-09 20:20:35 INFO  UserService - Login attempt for email: c@gmail.com
+2026-02-09 20:20:35 WARN  UserDAO - Failed login attempt for email: c@gmail.com
+2026-02-09 20:20:35 WARN  UserService - Login failed for email: c@gmail.com
+2026-02-09 20:20:53 INFO  UserService - Login attempt for email: c@gmail.com
+2026-02-09 20:20:53 INFO  UserDAO - User login successful for email: c@gmail.com
+2026-02-09 20:20:53 INFO  UserService - Login successful for email: c@gmail.com
+2026-02-09 20:21:01 INFO  LikeDAO - Fetching total likes received for userId 62
+2026-02-09 20:21:01 INFO  LikeDAO - Total likes received by userId 62 is 2
+2026-02-09 20:21:01 INFO  FollowService - Fetching follower demographics for user 62
+2026-02-09 20:22:06 INFO  UserService - Login attempt for email: d@gmail.com
+2026-02-09 20:22:06 INFO  UserDAO - User login successful for email: d@gmail.com
+2026-02-09 20:22:06 INFO  UserService - Login successful for email: d@gmail.com
+2026-02-09 20:24:29 INFO  PostService - User 63 attempting to create promotional post
+2026-02-09 20:24:29 INFO  PostDAO - Promotional post created successfully for userId: 63
+2026-02-09 20:32:48 INFO  PostService - User 63 attempting to create post
+2026-02-09 20:32:48 INFO  PostDAO - Post created successfully. postId: 248 for userId: 63
+2026-02-09 20:32:48 INFO  PostService - Post creation completed for userId: 63 postId: 248
+2026-02-09 20:34:18 INFO  PostService - User 63 attempting to create post
+2026-02-09 20:34:19 INFO  PostDAO - Post created successfully. postId: 249 for userId: 63
+2026-02-09 20:34:19 INFO  PostService - Post creation completed for userId: 63 postId: 249
+2026-02-09 20:36:34 INFO  LikeDAO - Fetching total likes received for userId 63
+2026-02-09 20:36:34 INFO  LikeDAO - Total likes received by userId 63 is 0
+2026-02-09 20:36:34 INFO  FollowService - Fetching follower demographics for user 63
+2026-02-09 20:40:41 INFO  UserService - Login attempt for email: c@gmail.com
+2026-02-09 20:40:41 INFO  UserDAO - User login successful for email: c@gmail.com
+2026-02-09 20:40:41 INFO  UserService - Login successful for email: c@gmail.com
+2026-02-09 20:40:56 INFO  PostService - User 62 attempting to create post
+2026-02-09 20:40:56 INFO  PostDAO - Post created successfully. postId: 250 for userId: 62
+2026-02-09 20:40:56 INFO  PostService - Post creation completed for userId: 62 postId: 250
+2026-02-09 20:42:50 INFO  UserService - Password reset attempt for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Password changed successfully for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Attempting to register user with email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - User registration successful for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Toggling privacy for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Privacy toggled successfully for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Login attempt for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Login successful for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:42:50 INFO  UserService - Password reset attempt for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Password reset successful for email: test@gmail.com
+2026-02-09 20:42:50 INFO  UserService - Attempting to register user with email: 
+2026-02-09 20:42:50 WARN  UserService - Registration failed: Email is empty
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:42:50 WARN  PostService - Post creation failed for userId: 0
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:42:50 WARN  PostService - Post creation failed for userId: 0
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to update post 1
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to update post 1
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:42:50 INFO  PostService - Fetching posts by hashtag: Java
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:42:50 INFO  PostService - Fetching posts by hashtag:    
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:42:50 INFO  PostService - Post creation completed for userId: 0 postId: 1
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create promotional post
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to delete post 1
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:42:50 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:42:50 INFO  PostService - Post creation completed for userId: 0 postId: 1
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:42:50 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to send connection request to user 2
+2026-02-09 20:42:50 WARN  ConnectionService - Connection blocked: 1 (BUSINESS) -> 2 (PERSONAL)
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to send connection request to user 1
+2026-02-09 20:42:50 WARN  ConnectionService - User 1 attempted to send connection request to self
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to remove connection with 2
+2026-02-09 20:42:50 WARN  ConnectionService - Remove failed: 1 and 2 are not connected
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to remove connection with 2
+2026-02-09 20:42:50 INFO  ConnectionService - Connection removed successfully between 1 and 2
+2026-02-09 20:42:50 INFO  ConnectionService - User 2 attempting to accept connection request from abc
+2026-02-09 20:42:50 INFO  ConnectionService - Connection accepted between 2 and 1
+2026-02-09 20:42:50 INFO  ConnectionService - Connection accepted notification created for user 1
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to send connection request to user 2
+2026-02-09 20:42:50 WARN  ConnectionService - Users already connected: 1 and 2
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to send connection request to user 2
+2026-02-09 20:42:50 INFO  ConnectionService - Connection request sent successfully: 1 -> 2
+2026-02-09 20:42:50 INFO  ConnectionService - Connection request notification created for user 2
+2026-02-09 20:42:50 INFO  ConnectionService - User 2 attempting to reject connection request from abc
+2026-02-09 20:42:50 WARN  ConnectionService - No pending request found from 1 to 2
+2026-02-09 20:42:50 INFO  ConnectionService - User 2 attempting to reject connection request from abc
+2026-02-09 20:42:50 WARN  ConnectionService - Reject failed: username abc does not exist
+2026-02-09 20:42:50 INFO  ConnectionService - User 1 attempting to send connection request to user 2
+2026-02-09 20:42:50 WARN  ConnectionService - Duplicate connection request: 1 -> 2
+2026-02-09 20:42:50 INFO  CommentService - User 2 attempting to comment on post 1
+2026-02-09 20:42:50 INFO  CommentService - Comment added successfully by user 2 on post 1
+2026-02-09 20:42:50 INFO  CommentService - Notification created for user 3 about comment on post 1
+2026-02-09 20:42:50 INFO  CommentService - User 2 attempting to comment on post 99
+2026-02-09 20:42:50 WARN  CommentService - Comment failed: Post 99 does not exist
+2026-02-09 20:42:50 INFO  CommentService - User 2 attempting to comment on post 1
+2026-02-09 20:42:50 WARN  CommentService - Comment failed: Empty comment by user 2
+2026-02-09 20:42:50 INFO  CommentService - User 2 attempting to comment on post 1
+2026-02-09 20:42:50 WARN  CommentService - Comment blocked: User 2 tried commenting on private account 3
+2026-02-09 20:42:50 INFO  FollowService - User 1 attempting to follow user 2
+2026-02-09 20:42:50 INFO  FollowService - User 1 successfully followed user 2
+2026-02-09 20:42:50 INFO  FollowService - User 1 attempting to follow user 1
+2026-02-09 20:42:50 WARN  FollowService - User 1 tried to follow themselves
+2026-02-09 20:42:50 INFO  FollowService - User 1 attempting to follow user 2
+2026-02-09 20:42:50 WARN  FollowService - Follow failed: Target user 2 does not exist
+2026-02-09 20:42:50 INFO  FollowService - Fetching follower demographics for user 1
+2026-02-09 20:42:50 INFO  FollowService - User 1 attempting to follow user 2
+2026-02-09 20:42:50 INFO  FollowService - User 1 successfully followed user 2
+2026-02-09 20:42:50 INFO  FollowService - Follow notification created for user 2
+2026-02-09 20:42:50 INFO  FollowService - Fetching follower demographics for user 1
+2026-02-09 20:42:50 INFO  FollowService - User 1 attempting to unfollow user 2
+2026-02-09 20:42:50 INFO  FollowService - User 1 successfully unfollowed user 2
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 WARN  LikeService - Like blocked: User 10 tried liking private account 2 post 1
+2026-02-09 20:42:50 INFO  LikeService - Fetching total likes received for user 10
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 liked post 1
+2026-02-09 20:42:50 INFO  LikeService - Notification created for user 2 about like on post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 liked post 1
+2026-02-09 20:42:50 INFO  LikeService - Fetching like count for post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 liked post 1
+2026-02-09 20:42:50 INFO  LikeService - Notification created for user -1 about like on post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 99
+2026-02-09 20:42:50 WARN  LikeService - Like failed: Post 99 does not exist (User 10)
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 liked post 1
+2026-02-09 20:42:50 INFO  LikeService - Notification created for user 2 about like on post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 WARN  LikeService - Like failed or duplicate: User 10 post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 attempting to like post 1
+2026-02-09 20:42:50 INFO  LikeService - User 10 liked post 1
+2026-02-09 20:42:50 INFO  LikeService - Notification created for user 2 about like on post 1
+2026-02-09 20:42:51 INFO  LikeService - User 10 attempting to unlike post 1
+2026-02-09 20:42:51 INFO  LikeService - User 10 unliked post 1
+2026-02-09 20:42:51 INFO  UserService - Attempting to register user with email: test@gmail.com
+2026-02-09 20:42:51 WARN  UserService - Registration failed: Weak password for email test@gmail.com
+2026-02-09 20:42:51 INFO  UserService - Attempting to register user with email: test@gmail.com
+2026-02-09 20:42:51 INFO  UserService - User registration successful for email: test@gmail.com
+2026-02-09 20:44:13 INFO  UserService - Password reset attempt for email: test@gmail.com
+2026-02-09 20:44:13 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:44:13 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:44:13 INFO  UserService - Password changed successfully for userId: 1
+2026-02-09 20:44:13 INFO  UserService - Attempting to register user with email: test@gmail.com
+2026-02-09 20:44:13 INFO  UserService - User registration successful for email: test@gmail.com
+2026-02-09 20:44:13 INFO  UserService - Toggling privacy for userId: 1
+2026-02-09 20:44:13 INFO  UserService - Privacy toggled successfully for userId: 1
+2026-02-09 20:44:13 INFO  UserService - Login attempt for email: test@gmail.com
+2026-02-09 20:44:14 INFO  UserService - Login successful for email: test@gmail.com
+2026-02-09 20:44:14 INFO  UserService - Password change attempt for userId: 1
+2026-02-09 20:44:14 INFO  UserService - Password reset attempt for email: test@gmail.com
+2026-02-09 20:44:14 INFO  UserService - Password reset successful for email: test@gmail.com
+2026-02-09 20:44:14 INFO  UserService - Attempting to register user with email: 
+2026-02-09 20:44:14 WARN  UserService - Registration failed: Email is empty
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:44:14 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:44:14 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:44:14 WARN  PostService - Post creation failed for userId: 0
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:44:14 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:44:14 WARN  PostService - Post creation failed for userId: 0
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to update post 1
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to update post 1
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:44:14 INFO  PostService - Fetching posts by hashtag: Java
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to repost post 10
+2026-02-09 20:44:14 INFO  PostService - Fetching posts by hashtag:    
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to pin post 5
+2026-02-09 20:44:14 INFO  PostService - User 0 attempting to create post
+2026-02-09 20:44:14 INFO  PostService - Post creation completed for userId: 0 postId: 1
+2026-02-09 20:44:14 INFO  PostService - User 0 attempting to create promotional post
+2026-02-09 20:44:14 INFO  PostService - User 1 attempting to unpin post 5
+2026-02-09 20:53:29 INFO  UserService - Login attempt for email: a@gmail,com
+2026-02-09 20:53:29 WARN  UserDAO - Failed login attempt for email: a@gmail,com
+2026-02-09 20:53:29 WARN  UserService - Login failed for email: a@gmail,com
+2026-02-09 20:53:43 INFO  UserService - Login attempt for email: a@gmail.com
+2026-02-09 20:53:43 INFO  UserDAO - User login successful for email: a@gmail.com
+2026-02-09 20:53:43 INFO  UserService - Login successful for email: a@gmail.com
+2026-02-09 23:07:45 INFO  UserService - Login attempt for email: b@gmail.com
+2026-02-09 23:07:49 INFO  UserDAO - User login successful for email: b@gmail.com
+2026-02-09 23:07:49 INFO  UserService - Login successful for email: b@gmail.com
+2026-02-09 23:08:29 INFO  PostService - User 22 attempting to create post
+2026-02-09 23:08:29 INFO  PostDAO - Post created successfully. postId: 251 for userId: 22
+2026-02-09 23:08:29 INFO  PostService - Post creation completed for userId: 22 postId: 251
+2026-02-09 23:09:11 INFO  PostService - User 22 attempting to update post 251
+2026-02-09 23:09:11 INFO  PostDAO - Post updated successfully. postId: 251 userId: 22
+2026-02-09 23:09:22 INFO  PostService - User 22 attempting to delete post 251
+2026-02-09 23:09:22 INFO  PostDAO - Post deleted successfully. postId: 251 userId: 22
+2026-02-09 23:10:36 INFO  PostService - Fetching posts by hashtag: java
+2026-02-09 23:12:14 INFO  FollowService - User 22 attempting to follow user 5
+2026-02-09 23:12:14 INFO  FollowDAO - Attempting to insert follow: 22 -> 5
+2026-02-09 23:12:14 INFO  FollowDAO - Follow inserted successfully: 22 -> 5
+2026-02-09 23:12:14 INFO  FollowService - User 22 successfully followed user 5
+2026-02-09 23:12:14 INFO  FollowService - Follow notification created for user 5
+2026-02-09 23:17:20 INFO  UserService - Login attempt for email: b@gmail.com
+2026-02-09 23:17:21 INFO  UserDAO - User login successful for email: b@gmail.com
+2026-02-09 23:17:21 INFO  UserService - Login successful for email: b@gmail.com
+2026-02-09 23:17:45 INFO  UserService - Login attempt for email: d@gmail.com
+2026-02-09 23:17:45 INFO  UserDAO - User login successful for email: d@gmail.com
+2026-02-09 23:17:45 INFO  UserService - Login successful for email: d@gmail.com

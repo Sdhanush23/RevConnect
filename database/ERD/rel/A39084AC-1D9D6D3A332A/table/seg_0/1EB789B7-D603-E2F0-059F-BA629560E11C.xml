@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="1EB789B7-D603-E2F0-059F-BA629560E11C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="COMMENTS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>COMMENTS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="COMMENT_ID" id="76DF73B4-FA38-F94A-A12F-2EF1B58BF8A2">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>COMMENTS</sourceObjSchema>
+<sourceObjName>COMMENT_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="POST_ID" id="08C52352-8258-0550-E677-F9DE38E1AC24">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>COMMENTS</sourceObjSchema>
+<sourceObjName>POST_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="293CE83B-147B-3DD4-263D-822FDA1D9CC0" referredColumn="67100886-4E5C-889D-40A0-85D4C37FB54E"/>
+</associations>
+</Column>
+<Column name="USER_ID" id="223BDCB8-5A10-01D0-6AD0-82743FA94E09">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>COMMENTS</sourceObjSchema>
+<sourceObjName>USER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3C6997AC-96EC-FCD5-49C6-F7B6D8131889" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="COMMENT_TEXT" id="560FEC4F-D936-98D7-1811-D3CC1C1F8032">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>COMMENTS</sourceObjSchema>
+<sourceObjName>COMMENT_TEXT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT028</logicalDatatype>
+<dataTypeSize>4000</dataTypeSize>
+<ownDataTypeParameters>4000,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CREATED_AT" id="5A29CC64-DDC6-B754-6ABB-B43BD681170A">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>COMMENTS</sourceObjSchema>
+<sourceObjName>CREATED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F7F1DB62-66A0-3641-37AA-BE9C9D3EB7DA" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="COMMENTS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008264</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="76DF73B4-FA38-F94A-A12F-2EF1B58BF8A2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="426FCB7B-47CF-0395-66CF-B9D442B7B3F5" name="FK_COMMENTS_POST">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="08C52352-8258-0550-E677-F9DE38E1AC24"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="23AB5C3E-0DA6-2DE7-48A8-5213590B299A" name="FK_COMMENTS_USER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="223BDCB8-5A10-01D0-6AD0-82743FA94E09"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

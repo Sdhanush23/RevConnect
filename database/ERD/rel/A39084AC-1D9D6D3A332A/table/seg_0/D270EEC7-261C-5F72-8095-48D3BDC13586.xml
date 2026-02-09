@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D270EEC7-261C-5F72-8095-48D3BDC13586" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="FOLLOWS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>FOLLOWS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="FOLLOWER_ID" id="F7E3F8A8-55C8-793E-F7DF-290F2BB347D8">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>FOLLOWS</sourceObjSchema>
+<sourceObjName>FOLLOWER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F19BA9C6-E264-FF01-AAF0-F8C22274238B" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="FOLLOWING_ID" id="D77A939E-6F48-DFD0-D769-BFC0205AF875">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>FOLLOWS</sourceObjSchema>
+<sourceObjName>FOLLOWING_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="DEFBC536-C958-8DD0-3557-8812A6FB5571" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="FOLLOWED_AT" id="13545195-ED49-5F09-FC0D-ED78F6C78000">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>FOLLOWS</sourceObjSchema>
+<sourceObjName>FOLLOWED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D87E0F7F-B17E-E193-B0A8-C234EEFBEDDF" name="PK_FOLLOWS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PK_FOLLOWS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7E3F8A8-55C8-793E-F7DF-290F2BB347D8"/>
+<colUsage columnID="D77A939E-6F48-DFD0-D769-BFC0205AF875"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F65F9E00-C1B9-71B3-734E-7607C1AE50ED" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PK_FOLLOWS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PK_FOLLOWS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7E3F8A8-55C8-793E-F7DF-290F2BB347D8"/>
+<colUsage columnID="D77A939E-6F48-DFD0-D769-BFC0205AF875"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="959FE6A3-D31A-6E44-CBEB-C31A08C0B175" name="FK_FOLLOWS_FOLLOWER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7E3F8A8-55C8-793E-F7DF-290F2BB347D8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F47A7A67-C8D4-F2D9-03F3-390E374FFEC5" name="FK_FOLLOWS_FOLLOWING">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D77A939E-6F48-DFD0-D769-BFC0205AF875"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

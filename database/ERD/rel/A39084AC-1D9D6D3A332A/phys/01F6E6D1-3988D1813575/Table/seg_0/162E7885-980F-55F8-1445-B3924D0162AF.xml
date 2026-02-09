@@ -1,0 +1,91 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="CONNECTIONS" directorySegmentName="seg_0" id="162E7885-980F-55F8-1445-B3924D0162AF">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>FCCA7F1D-07E0-7A0D-FCA0-6D2D62741DD8</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="RECEIVER_ID" id="235F1A8E-B08C-DFA1-A8C3-85E04ACB849F">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="SENDER_ID" id="3F2A222E-82E3-F7F0-40A0-5E815F97E45C">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="STATUS" id="413E0B76-06FF-1A2F-BA6C-AF1B693676EA">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="REQUESTED_AT" id="B8F8EB77-EBEC-C742-CEA4-92828633FE49">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="CONNECTION_ID" id="BBD13C84-8E5C-6DB8-9238-369D732B769E">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="UNIQUE_CONNECTION_PAIR" id="7A20DCC8-F3F1-F9ED-9118-7C79A64F06ED">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_CONNECTIONS_SENDER" id="75660067-A3AC-C2BC-E7F4-451FDDF34127">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_CONNECTIONS_RECEIVER" id="CF1045B1-FDCB-CB2F-1C64-15B78D74E5C9">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="CONNECTIONS_PK" id="696E43D3-D8D9-1B38-126E-A6DE25023E5B">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="UNIQUE_CONNECTION_PAIR" id="171B536C-E6D8-C748-F899-BC2DA1494942">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<existingIndex>7A20DCC8-F3F1-F9ED-9118-7C79A64F06ED</existingIndex>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

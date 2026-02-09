@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BD156C69-51FF-050A-4602-DA2FF972C091" containerWithKeyObject="5D0B3582-34A9-F7CD-AE45-AAC8BCB2A375" localFKIndex="521B93C0-EF38-9263-F0AC-032C46B7E9A2" name="FK_PROFILES_USER">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>FK_PROFILES_USER</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>DHANU.USERS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>2541A286-DADF-9096-B6CB-803520B428A4</referredTableID>
+<keyObject>BEB7EAAB-E2D7-01E7-C77B-512582310AF9</keyObject>
+<referredKeyID>BEB7EAAB-E2D7-01E7-C77B-512582310AF9</referredKeyID>
+<mandatory>false</mandatory>
+<refColNames>USER_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

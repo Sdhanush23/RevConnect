@@ -1,0 +1,233 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5D0B3582-34A9-F7CD-AE45-AAC8BCB2A375" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PROFILES">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PROFILES</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="PROFILE_ID" id="472C6001-AD5B-6F76-4ACB-F259D817F0A4">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>PROFILE_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USER_ID" id="DC69A8CC-859E-33D8-8B12-0E302B78FC8A">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>USER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BD156C69-51FF-050A-4602-DA2FF972C091" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="FULL_NAME" id="4CB65A9D-3701-F2FC-41B7-FD7180251170">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>FULL_NAME</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BIO" id="28004328-F7EC-99FA-0C70-13D418D6B325">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>BIO</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="PROFILE_PICTURE_PATH" id="C4C0D68E-6912-8A08-0978-D3628FC554DB">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>PROFILE_PICTURE_PATH</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LOCATION" id="B73127DB-8C5C-8525-BD1C-7A3C0468C433">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>LOCATION</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="WEBSITE" id="AACB9EDB-B1C6-1085-EB71-4AAAAE68B3C0">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>WEBSITE</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CATEGORY" id="9994AF83-8B1D-5797-23D5-A4087C87D090">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>CATEGORY</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DETAILED_BIO" id="0B85A8ED-5F89-D182-B959-6B52405A046A">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>DETAILED_BIO</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>500 BYTE</dataTypeSize>
+<ownDataTypeParameters>500 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BUSINESS_ADDRESS" id="715990A3-29AD-762D-C7E0-C7B2D5CA2379">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>BUSINESS_ADDRESS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CONTACT_INFO" id="D8E21603-0773-C809-FABF-F6D3D092F902">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>CONTACT_INFO</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BUSINESS_HOURS" id="141B08BE-AB22-05B3-1469-B02F3B369EA4">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>PROFILES</sourceObjSchema>
+<sourceObjName>BUSINESS_HOURS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="73E10FC4-BC31-833F-4AA4-8195E21B1C3C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PROFILES_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008253</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="472C6001-AD5B-6F76-4ACB-F259D817F0A4"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="017C21A5-0D41-4CE1-B76F-5D1D4673061F" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PROFILES_USER_ID_UN">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008254</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC69A8CC-859E-33D8-8B12-0E302B78FC8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="521B93C0-EF38-9263-F0AC-032C46B7E9A2" name="FK_PROFILES_USER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC69A8CC-859E-33D8-8B12-0E302B78FC8A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,160 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="162E7885-980F-55F8-1445-B3924D0162AF" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="CONNECTIONS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>CONNECTIONS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="CONNECTION_ID" id="BBD13C84-8E5C-6DB8-9238-369D732B769E">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>CONNECTIONS</sourceObjSchema>
+<sourceObjName>CONNECTION_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="SENDER_ID" id="3F2A222E-82E3-F7F0-40A0-5E815F97E45C">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>CONNECTIONS</sourceObjSchema>
+<sourceObjName>SENDER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B456F1DF-2151-884D-3CE4-E8D9EFF67E0D" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="RECEIVER_ID" id="235F1A8E-B08C-DFA1-A8C3-85E04ACB849F">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>CONNECTIONS</sourceObjSchema>
+<sourceObjName>RECEIVER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BA5F8113-B647-923A-6B2C-575EE7350C5D" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="STATUS" id="413E0B76-06FF-1A2F-BA6C-AF1B693676EA">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>CONNECTIONS</sourceObjSchema>
+<sourceObjName>STATUS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<constraintName>SYS_C008275</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;ACCEPTED&apos;" description=""/>
+<valueDef value="&apos;PENDING&apos;" description=""/>
+<valueDef value="&apos;REJECTED&apos;" description=""/>
+</listOfValues>
+<ownDataTypeParameters>20 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="REQUESTED_AT" id="B8F8EB77-EBEC-C742-CEA4-92828633FE49">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>CONNECTIONS</sourceObjSchema>
+<sourceObjName>REQUESTED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="696E43D3-D8D9-1B38-126E-A6DE25023E5B" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="CONNECTIONS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008276</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BBD13C84-8E5C-6DB8-9238-369D732B769E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="171B536C-E6D8-C748-F899-BC2DA1494942" name="UNIQUE_CONNECTION_PAIR">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>UNIQUE_CONNECTION_PAIR</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F2A222E-82E3-F7F0-40A0-5E815F97E45C"/>
+<colUsage columnID="235F1A8E-B08C-DFA1-A8C3-85E04ACB849F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7A20DCC8-F3F1-F9ED-9118-7C79A64F06ED" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="UNIQUE_CONNECTION_PAIR">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>UNIQUE_CONNECTION_PAIR</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F2A222E-82E3-F7F0-40A0-5E815F97E45C"/>
+<colUsage columnID="235F1A8E-B08C-DFA1-A8C3-85E04ACB849F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CF1045B1-FDCB-CB2F-1C64-15B78D74E5C9" name="FK_CONNECTIONS_RECEIVER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="235F1A8E-B08C-DFA1-A8C3-85E04ACB849F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="75660067-A3AC-C2BC-E7F4-451FDDF34127" name="FK_CONNECTIONS_SENDER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3F2A222E-82E3-F7F0-40A0-5E815F97E45C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

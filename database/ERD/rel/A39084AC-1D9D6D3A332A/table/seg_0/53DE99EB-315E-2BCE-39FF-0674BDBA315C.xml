@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="53DE99EB-315E-2BCE-39FF-0674BDBA315C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="BUSINESS_LINKS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>BUSINESS_LINKS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="LINK_ID" id="A8297AD4-142D-8D6C-6A3A-8C4A42109201">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>BUSINESS_LINKS</sourceObjSchema>
+<sourceObjName>LINK_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="BUSINESS_ID" id="4BF56A2F-5A91-3211-98C5-2B42CB2F23C8">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>BUSINESS_LINKS</sourceObjSchema>
+<sourceObjName>BUSINESS_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4062226C-8015-C6CF-49C4-AB55E1F7E9E9" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="LINK_TITLE" id="003A7480-F2E8-1AAD-52AE-D03DFD578924">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>BUSINESS_LINKS</sourceObjSchema>
+<sourceObjName>LINK_TITLE</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="LINK_URL" id="62DA7F07-6F3C-FED7-C013-F0BFA122FAB5">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>BUSINESS_LINKS</sourceObjSchema>
+<sourceObjName>LINK_URL</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>300 BYTE</dataTypeSize>
+<ownDataTypeParameters>300 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CREATED_AT" id="D1042F54-0461-6CB6-F7D8-36B9D2C91AAB">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>BUSINESS_LINKS</sourceObjSchema>
+<sourceObjName>CREATED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="E4DCFF71-E974-2402-F541-1D776572E9C0" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="BUSINESS_LINKS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008314</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A8297AD4-142D-8D6C-6A3A-8C4A42109201"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="9CAC9F61-7081-832C-73A4-E18ACFCF0EE7" name="FK_BUSINESS_LINKS_USER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4BF56A2F-5A91-3211-98C5-2B42CB2F23C8"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

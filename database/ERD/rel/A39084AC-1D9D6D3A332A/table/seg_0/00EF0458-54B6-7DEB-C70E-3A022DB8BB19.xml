@@ -1,0 +1,97 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="00EF0458-54B6-7DEB-C70E-3A022DB8BB19" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="POST_HASHTAGS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>POST_HASHTAGS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="POST_ID" id="0ACF20C6-DF3F-179F-479D-4136FE56EDD3">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_HASHTAGS</sourceObjSchema>
+<sourceObjName>POST_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BD724BB0-86B3-B2B1-6125-6BF0FB143AFC" referredColumn="67100886-4E5C-889D-40A0-85D4C37FB54E"/>
+</associations>
+</Column>
+<Column name="HASHTAG_ID" id="C6F78214-0F28-79E0-73B2-7693D8A573D7">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_HASHTAGS</sourceObjSchema>
+<sourceObjName>HASHTAG_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D7EFB598-A346-05AE-A3CF-D6EF316DDB8D" referredColumn="CA311A92-8417-3325-E37E-EA75FE4A4402"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="83DA5B5D-EE04-2FE8-6E1C-9A69A0DA636F" name="PK_POST_HASHTAGS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PK_POST_HASHTAGS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0ACF20C6-DF3F-179F-479D-4136FE56EDD3"/>
+<colUsage columnID="C6F78214-0F28-79E0-73B2-7693D8A573D7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="71609D33-2A15-D780-5445-BB4AC772B78C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="PK_POST_HASHTAGS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>PK_POST_HASHTAGS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0ACF20C6-DF3F-179F-479D-4136FE56EDD3"/>
+<colUsage columnID="C6F78214-0F28-79E0-73B2-7693D8A573D7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="298FAF01-CB5C-6A28-0ED8-414DC110FF04" name="FK_PH_HASHTAG">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C6F78214-0F28-79E0-73B2-7693D8A573D7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C4C92683-4F9C-FA16-14BC-44DAD424AE7E" name="FK_PH_POST">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="0ACF20C6-DF3F-179F-479D-4136FE56EDD3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

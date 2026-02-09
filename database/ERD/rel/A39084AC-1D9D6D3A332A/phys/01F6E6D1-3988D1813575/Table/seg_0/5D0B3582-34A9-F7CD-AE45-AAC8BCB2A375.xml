@@ -1,0 +1,110 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PROFILES" directorySegmentName="seg_0" id="5D0B3582-34A9-F7CD-AE45-AAC8BCB2A375">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>FCCA7F1D-07E0-7A0D-FCA0-6D2D62741DD8</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="DETAILED_BIO" id="0B85A8ED-5F89-D182-B959-6B52405A046A">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BUSINESS_HOURS" id="141B08BE-AB22-05B3-1469-B02F3B369EA4">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BIO" id="28004328-F7EC-99FA-0C70-13D418D6B325">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROFILE_ID" id="472C6001-AD5B-6F76-4ACB-F259D817F0A4">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FULL_NAME" id="4CB65A9D-3701-F2FC-41B7-FD7180251170">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="BUSINESS_ADDRESS" id="715990A3-29AD-762D-C7E0-C7B2D5CA2379">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CATEGORY" id="9994AF83-8B1D-5797-23D5-A4087C87D090">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="WEBSITE" id="AACB9EDB-B1C6-1085-EB71-4AAAAE68B3C0">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="LOCATION" id="B73127DB-8C5C-8525-BD1C-7A3C0468C433">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PROFILE_PICTURE_PATH" id="C4C0D68E-6912-8A08-0978-D3628FC554DB">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CONTACT_INFO" id="D8E21603-0773-C809-FABF-F6D3D092F902">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="USER_ID" id="DC69A8CC-859E-33D8-8B12-0E302B78FC8A">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_PROFILES_USER" id="521B93C0-EF38-9263-F0AC-032C46B7E9A2">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PROFILES_PK" id="73E10FC4-BC31-833F-4AA4-8195E21B1C3C">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<uniqueKeys>
+<UniqueKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.UniqueOraclev10g" name="PROFILES_USER_ID_UN" id="017C21A5-0D41-4CE1-B76F-5D1D4673061F">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<schemaObject>F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8</schemaObject>
+<segment>506AD261-431E-3594-C25A-34888BE20407</segment>
+<tableSpace>C1C79FB2-E4EB-D2B0-7645-FA9681766E60</tableSpace>
+<indexSegment>506AD261-431E-3594-C25A-34888BE20407</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</UniqueKey>
+</uniqueKeys>
+</TableProxyOraclev20c>

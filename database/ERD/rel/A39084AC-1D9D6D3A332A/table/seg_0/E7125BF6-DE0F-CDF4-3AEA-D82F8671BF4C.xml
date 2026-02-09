@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E7125BF6-DE0F-CDF4-3AEA-D82F8671BF4C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="HASHTAGS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>HASHTAGS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:33 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="HASHTAG_ID" id="CA311A92-8417-3325-E37E-EA75FE4A4402">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>HASHTAGS</sourceObjSchema>
+<sourceObjName>HASHTAG_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NAME" id="6EB6EC30-3502-4DBE-1817-2F7B50C85E56">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>HASHTAGS</sourceObjSchema>
+<sourceObjName>NAME</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 BYTE</dataTypeSize>
+<ownDataTypeParameters>100 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6EE2A993-A7CB-5E96-99EC-7E2D70690122" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="HASHTAGS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008288</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CA311A92-8417-3325-E37E-EA75FE4A4402"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="850790AE-E916-5B0C-E294-016ADFDD2E5E" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="HASHTAGS_NAME_UN">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008289</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6EB6EC30-3502-4DBE-1817-2F7B50C85E56"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

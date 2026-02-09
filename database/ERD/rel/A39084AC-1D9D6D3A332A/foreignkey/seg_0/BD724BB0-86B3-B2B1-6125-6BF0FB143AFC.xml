@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="BD724BB0-86B3-B2B1-6125-6BF0FB143AFC" containerWithKeyObject="00EF0458-54B6-7DEB-C70E-3A022DB8BB19" localFKIndex="C4C92683-4F9C-FA16-14BC-44DAD424AE7E" name="FK_PH_POST">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>FK_PH_POST</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>DHANU.POSTS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>43B8B5B9-6A4E-071F-7250-4334259E11C0</referredTableID>
+<keyObject>C560B19F-F4F3-FA59-B9C4-6959E7CEF40F</keyObject>
+<referredKeyID>C560B19F-F4F3-FA59-B9C4-6959E7CEF40F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>POST_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

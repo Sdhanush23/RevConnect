@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D7EFB598-A346-05AE-A3CF-D6EF316DDB8D" containerWithKeyObject="00EF0458-54B6-7DEB-C70E-3A022DB8BB19" localFKIndex="298FAF01-CB5C-6A28-0ED8-414DC110FF04" name="FK_PH_HASHTAG">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>FK_PH_HASHTAG</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<referredTableLongName>DHANU.HASHTAGS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E7125BF6-DE0F-CDF4-3AEA-D82F8671BF4C</referredTableID>
+<keyObject>6EE2A993-A7CB-5E96-99EC-7E2D70690122</keyObject>
+<referredKeyID>6EE2A993-A7CB-5E96-99EC-7E2D70690122</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>HASHTAG_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

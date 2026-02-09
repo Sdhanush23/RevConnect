@@ -1,0 +1,139 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="6C16390E-222C-5405-0E5F-54CA7E67B07F" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="POST_VIEWS">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>POST_VIEWS</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:32 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="VIEW_ID" id="058348A6-996D-913A-15A7-FD316484D677">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_VIEWS</sourceObjSchema>
+<sourceObjName>VIEW_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="POST_ID" id="EF35FB4A-72F6-7D1D-9C30-932150D188E6">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_VIEWS</sourceObjSchema>
+<sourceObjName>POST_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="02916B4D-71FA-FA9E-6230-DECD19B7BF4F" referredColumn="67100886-4E5C-889D-40A0-85D4C37FB54E"/>
+</associations>
+</Column>
+<Column name="USER_ID" id="F8DDBD76-4671-9880-F261-14E271F72F53">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_VIEWS</sourceObjSchema>
+<sourceObjName>USER_ID</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="2F9CDBFE-0326-E561-29BD-575CFB727042" referredColumn="FDF65507-A32D-CCC6-210E-C8497561F2C3"/>
+</associations>
+</Column>
+<Column name="VIEWED_AT" id="7F8474C8-FDB8-4D7E-5DDA-0315AE09AEA3">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>POST_VIEWS</sourceObjSchema>
+<sourceObjName>VIEWED_AT</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:34 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT015</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<defaultValue>CURRENT_TIMESTAMP</defaultValue>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="28ADDBD4-DC55-93C9-B78E-CD2D2A416DE6" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="POST_VIEWS_PK">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>SYS_C008329</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="058348A6-996D-913A-15A7-FD316484D677"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1158FBE9-BFCF-D250-790F-6A5DEA0091ED" name="UNIQUE_POST_USER">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>UNIQUE_POST_USER</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:42 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF35FB4A-72F6-7D1D-9C30-932150D188E6"/>
+<colUsage columnID="F8DDBD76-4671-9880-F261-14E271F72F53"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="16606A61-6FA0-0809-0823-6413A4C7154C" schemaObject="F3ED549C-ED16-3D9B-C91D-A6EBF042CFD8" name="UNIQUE_POST_USER">
+<sourceConnName>RevConnect</sourceConnName>
+<sourceObjSchema>DHANU</sourceObjSchema>
+<sourceObjName>UNIQUE_POST_USER</sourceObjName>
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:38 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF35FB4A-72F6-7D1D-9C30-932150D188E6"/>
+<colUsage columnID="F8DDBD76-4671-9880-F261-14E271F72F53"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E93F7A0A-920C-32DC-98AB-82C44B05D1B1" name="FK_POST_VIEWS_POST">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EF35FB4A-72F6-7D1D-9C30-932150D188E6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="669BD7A0-2BBD-C1BD-A479-6244A5A7AFB2" name="FK_POST_VIEWS_USER">
+<createdBy>dhanush</createdBy>
+<createdTime>2026-02-08 10:51:46 UTC</createdTime>
+<ownerDesignName>ERD</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F8DDBD76-4671-9880-F261-14E271F72F53"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
